@@ -194,3 +194,8 @@ Sales-Intelligence-Customer-Insights-Dashboard/
 
 This project demonstrates the complete Power BI development lifecycle—from raw data preparation and modeling to interactive dashboard creation—helping stakeholders monitor sales performance, customer behavior, and business KPIs through an intuitive reporting solution.
 
+##  Note
+
+The Power BI (.pbix) file is larger than GitHub's web upload limit (25 MB).
+
+If you'd like to review the complete Power BI project, please contact me via LinkedIn or email. The dashboard screenshot and complete project documentation are available in this repository.
